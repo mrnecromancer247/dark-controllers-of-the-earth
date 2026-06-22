@@ -1,0 +1,20 @@
+# Build output
+*.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+
+# MSVC / VS junk
+.vs/
+*.user
+Debug/
+Release/
+x64/
+x86/
+
+# OS
+Thumbs.db
+.DS_Store
