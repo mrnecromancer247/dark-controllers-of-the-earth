@@ -9,9 +9,9 @@ close to the original console version as possible.
 
 Unfortunately, the PC version has no native controller support. To work around this, the
 mod emulates keyboard and mouse input through **DirectInput8**, using an **SDL2**
-compatibility layer. Most modern controllers are supported, including Xbox 360, Xbox One,
-Xbox Series X|S, DualShock 4, DualSense, Nintendo Switch Pro Controller, and 8BitDo pads
-(wired or wireless).
+compatibility layer. It works with **both the Steam and GOG releases** of the game. Most
+modern controllers are supported, including Xbox 360, Xbox One, Xbox Series X|S, DualShock
+4, DualSense, Nintendo Switch Pro Controller, and 8BitDo pads (wired or wireless).
 
 ---
 
